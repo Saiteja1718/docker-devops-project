@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>User Profile Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>User Profile Manager</h1>
+            <p>Docker and Jenkins DevOps Project</p>
+        </header>
+
+        <section class="panel">
+            <h2>Create or Update Profile</h2>
+
+            <form id="userForm">
+                <input id="userId" type="hidden">
+
+                <label for="name">Full Name</label>
+                <input id="name" required>
+
+                <label for="email">Email Address</label>
+                <input id="email" type="email" required>
+
+                <label for="jobTitle">Job Title</label>
+                <input id="jobTitle" required>
+
+                <label for="location">Location</label>
+                <input id="location" required>
+
+                <button type="submit">Save Profile</button>
+                <button type="button" id="cancelEdit">
+                    Clear Form
+                </button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="panel">
+            <h2>Saved Profiles</h2>
+            <div id="users"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
